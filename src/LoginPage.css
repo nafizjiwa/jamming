@@ -1,0 +1,96 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Slackey&display=swap');
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.App-button {
+  border-radius: 5px;
+  box-shadow: none;
+  font-size: 25px;
+  font-weight: 800;
+  color: purple;
+}
+
+.App-button:active{
+  color: black;
+  background-color: rgb(190, 111, 177);
+  border-color: none;
+}
+
+.App-button:hover {
+  /* box-shadow: ; */
+  border-width: 5px;
+  border-color: rgb(190, 111, 177) ;
+  color: black;
+}
+.Purple-M{
+  color: purple;
+  font-family: "Slackey", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.results-section{
+  color: black;
+  display: flex;
+   flex-wrap: wrap; /* Allows images to wrap into multiple rows */
+  justify-content: space-evenly; /* Even spacing between images */
+  align-items: center; /* Aligns images vertically */
+  gap: 10px; /* Adds space between images */
+}
+.results-image{
+  width: 200px; /* Set image size */
+  height: auto; /* Maintain aspect ratio */
+  overflow: hidden;
+  border-radius: 50%;
+}
+.resuts-section-content{
+  width: 200px; /* Set image size */
+  height: 200px; /* Maintain aspect ratio */
+  overflow: hidden;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  
+
+}
+body {
+  margin: 0;
+  font-family:'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 100%;
+  height: 100%;
+}
+.header {
+  height: 60px;
+  background-color: rgb(42, 2, 58);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.title_header{
+  margin: 0;
+  color: whitesmoke;
+}
+.three_m{
+  color: rgb(69, 3, 190);
+}
+.main_container {
+  background: url('../src/images/background_photo_desktop.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed; /* Keeps background steady while scrolling */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh; /* Expands cleanly instead of cutting off at 100vh */
+  padding-bottom: 40px;
+}
+.main_content {
+  margin-top: 100px;
+}
+.label {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.4em;
+  font-weight: 600;
+  color: whitesmoke;
+}
+.input_box{
+  height: 30px;
+  width: 250px;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.3em;
+  color: whitesmoke;
+  margin-bottom: 10px;
+  border-radius: 7px;
+  color:rgb(42, 2, 58);
+  margin-left: 25px;
+  padding-left: 15px;
+}
+.search_button {
+  background-color: rgb(33, 1, 46);
+  color: whitesmoke;
+  width: 160px;
+  height: 40px;
+  border-radius: 17px;
+  margin-left: 15px;
+  font-weight: 700;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.1em;
+  cursor: pointer;
+}
+.reset_button {
+  background-color: transparent;
+  color: whitesmoke;
+  border: 2px solid whitesmoke;
+  width: 130px;
+  height: 40px;
+  border-radius: 17px;
+  margin-left: 10px;
+  font-weight: 700;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.reset_button:hover {
+  background-color: whitesmoke;
+  color: rgb(33, 1, 46);
+}
+
+.container2 {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px;
+  /* border: 5px solid yellow; */
+  width: 700px;
+}
+.container2 > ._div {
+  max-height: 480px; /* Caps height so both boxes stay even */
+  overflow-y: auto;  /* Adds vertical scrollbar inside each box */
+  overflow-x: hidden;
+  background-color: rgb(21, 0, 29);
+  opacity: .75;
+  color: whitesmoke;
+  border-left: 7px solid black;
+  border-right: 7px solid black;
+  border-radius: 7px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.container2 > .results {
+  width: 45%;
+}
+.container2 > .playlist {
+  width: 45%;
+}
+.container2 > .playlist > .save_button {
+  background-color: rgb(73, 73, 241);
+  border-color: rgb(73, 73, 241);
+  color: whitesmoke;
+  border-radius: 20px;
+  width: 180px;
+  height: 30px;
+  margin: 7px auto;
+}
+
+/* 2. Remove the individual bottom border from .song_name */
+.song_name {
+  border-bottom: none;
+  padding-bottom: 0;
+  font-size: .8em;
+  opacity: .7;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.vertical_line{
+  border-left: 2px solid whitesmoke;
+  margin: 5px;
+  /* height: 5px; */
+}
+.bold {
+  font-weight: 900;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.add_sign{
+  font-size: 1.4em;
+}
+.results{
+  border: 4px solid rgb(170, 152, 155);
+}
+.results input {
+  background-color:  rgb(21, 0, 29);
+  border: none;
+  border-bottom: 1px solid whitesmoke;
+  /* opacity: .75; */
+  height: 30px;
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+  padding: 0 15%;
+  margin-top: 10px;
+ 
+}
+.results input:focus {
+  outline: none;
+}
+
+
+/* 1. Put one unified bottom border on the entire track row */
+.results_main_section {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(245, 245, 245, 0.45);
+  padding: 6px 0;
+}
+
+.results_main_section > .results_section {
+  width: 70%;
+  flex-grow: 1;
+  min-width: 0; /* Critical: stops flex item from overflowing past + / - buttons */
+  padding-right: 8px;
+}
+/* 4. Remove the individual bottom border from + and - buttons */
+.results_main_section > .results_section_button,
+.remove_button {
+  font-size: 1.5em;
+  color: whitesmoke;
+  background-color: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0 8px;
+  opacity: .75;
+  cursor: pointer;
+  transition-duration: 0.1s;
+}
+.results_main_section > .results_section_button:active{
+  color: rgb(92, 87, 87);   
+}
+.results_main_section > .remove_button{
+  font-size: 2em;
+}
+.results_main_section > .remove_button:active{
+  color: rgb(92, 87, 87);   
+}
+.result_sections > .play_list_section {
+  font-size: 1.3em;
+  color: whitesmoke;
+  background-color:  rgb(21, 0, 29);
+  box-shadow: none;
+  border-width: 0px;
+  border-bottom: 1px solid whitesmoke;
+  opacity: .75;
+  transition-duration: 0.1s;
+}
+.result_sections > .play_list_section:active {
+  color: rgb(92, 87, 87);
+}
+.uri{
+  display: flex;
+
+}
+.spotify_link {
+  color: black;
+}
+#create_playlist{
+  display: none;
+}
+.ten_margin{
+  margin-bottom: 10px;
+}
+
+/* 3. Remove the individual bottom border from .preview_button */
+.preview_button {
+  background-color: transparent;
+  color: whitesmoke;
+  border: none;
+  font-size: 1.1em;
+  padding: 0 10px;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: color 0.15s ease, transform 0.1s ease;
+}
+
+.preview_button:hover {
+  color: rgb(115, 115, 255);
+  transform: scale(1.1);
+}
+.results_main_section {
+  display: flex;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.album_thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  object-fit: cover;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.playlist_actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.playlist_actions > .save_button,
+.playlist_actions > .export_button {
+  width: 140px;
+  height: 32px;
+  border-radius: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.playlist_actions > .export_button {
+  background-color: transparent;
+  color: whitesmoke;
+  border: 2px solid rgb(73, 73, 241);
+  transition: background-color 0.2s ease;
+}
+
+.playlist_actions > .export_button:hover {
+  background-color: rgb(73, 73, 241);
+}
+
