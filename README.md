@@ -32,7 +32,14 @@ src/
 └── util/
     └── iTunes.js       # iTunes Search API fetch logic and JSON data formatting
 ```
+## Future Improvements
+- **Loading & Error States:** Add visual loading spinners during iTunes API requests and user-friendly error/empty-state banners when a search returns no matches or fails.
+- **Persistent Playlist History:** Store multiple saved playlists in `localStorage` so users can revisit, edit, or re-export past playlists across browser sessions.
+- **Audio Progress Bar & Volume Control:** Upgrade the 30-second audio preview button with a playback progress indicator, time remaining display, and volume slider.
+- **Track Reordering:** Implement drag-and-drop or up/down controls so users can customize the track order inside their playlist before exporting to CSV.
+- **Additional Export Formats:** Support exporting playlists to `.json` or `.m3u` formats alongside `.csv`.
 
+```
 ## Getting Started
 
 ### Prerequisites
