@@ -6,7 +6,6 @@ A responsive React web application that lets users search the iTunes music catal
 
 ## Preview
 ![Jammming App Screenshot](./screenshot.png)
-*(Tip: Save your screenshot as `screenshot.png` in the root folder of your repo so it renders right here on GitHub!)*
 
 ## Features
 - **Instant iTunes Search & Reset:** Search tracks by artist or song title via the public iTunes Search API with one-click **Search** and **Reset** controls—no OAuth or API keys required.
@@ -58,12 +57,4 @@ src/
    npm start
    ```
 
-## Updating `README.md` on GitHub
-1. Save your screenshot as **`screenshot.png`** in the root folder of your project (alongside `package.json`).
-2. Replace the contents of your **`README.md`** file with the markdown above.
-3. Commit and push both files to GitHub:
-   ```bash
-   git add README.md screenshot.png
-   git commit -m "Update README with live demo link, CSV export feature, and app screenshot"
-   git push origin main
-   ```
+
